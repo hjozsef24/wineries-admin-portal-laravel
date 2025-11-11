@@ -1,0 +1,41 @@
+form.form__register {
+    &.form__register--admin {
+        width: 45%;
+        justify-content: center;
+
+        @include max-width($xl-max) {
+            width: 100%;
+        }
+
+        .input__wrapper--password {
+            img {
+                top: 42px;
+            }
+        }
+    }
+
+    .input__group--checkbox {
+        align-items: flex-start;
+
+        label {
+            color: $color-neutral-500;
+            width: calc(100% - 24px);
+
+            &,
+            a {
+                font-size: 14px;
+                line-height: 20px;
+                font-weight: 400;
+            }
+
+            a {
+                text-decoration: underline;
+                color: $color-brand-green;
+            }
+        }
+
+        input {
+            margin: 6px 0 0 0px;
+        }
+    }
+}

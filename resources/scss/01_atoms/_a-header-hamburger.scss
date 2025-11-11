@@ -1,0 +1,45 @@
+.header__hamburger {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    width: fit-content;
+
+    @include max-width($xl-max) {
+        display: flex;
+    }
+
+    &.is-active {
+        .header__hamburger--inner {
+            &:nth-child(2) {
+                display: none;
+            }
+
+            &:first-of-type {
+                transform: translateX(0px) translateY(3px) rotate(45deg);
+            }
+
+            &:last-of-type {
+                transform: translateX(0px) translateY(-3px) rotate(-45deg);
+            }
+        }
+    }
+
+    .header__hamburger--inner {
+        height: 2px;
+        display: block;
+        border-radius: 8px;
+        background-color: $color-white;
+        transition: all 0.3s ease-in-out;
+        width: 24px;
+    }
+}
+
+header.is-scrolled {
+    .header__hamburger {
+        .header__hamburger--inner {
+            background-color: $color-neutral-700;
+        }
+    }
+}

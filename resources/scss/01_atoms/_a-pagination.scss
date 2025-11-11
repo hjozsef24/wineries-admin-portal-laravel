@@ -1,0 +1,49 @@
+.pagination {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    .inactive {
+        color: $color-neutral-500;
+        cursor: default;
+        padding: 2px 4px;
+
+        &.current {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 32px;
+            width: 32px;
+            border: 1px solid $color-brand-green;
+            border-radius: 6px;
+            text-align: center;
+            color: $color-white;
+            background-color: $color-brand-green;
+        }
+    }
+
+    a {
+        &.previous,
+        &.next {
+            padding: 2px 4px;
+        }
+
+        &:not(.previous):not(.next) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border: 1px solid #777986;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        &,
+        &:visited {
+            color: $color-neutral-800;
+        }
+    }
+}

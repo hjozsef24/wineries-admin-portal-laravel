@@ -1,0 +1,54 @@
+.template--non-authenticated {
+    background: $color-neutral-100;
+
+    header {
+        display: block;
+
+        .row,
+        .col-12 {
+            @include max-width($xl-max) {
+                --bs-gutter-x: 0px;
+            }
+        }
+    }
+
+    .content__wrapper {
+        width: 100%;
+        max-width: 100%;
+        padding-top: 88px;
+        padding-bottom: 132px;
+
+        @include max-width($xl-max) {
+            padding-left: 0;
+            padding-right: 0;
+            padding-top: 40px;
+            padding-bottom: 160px;
+        }
+
+        &:has(.template--not-found) {
+            background-color: $color-white;
+        }
+    }
+
+    .btn--back-to {
+        margin: 24px auto 0;
+        padding: 14px 24px;
+        width: 352px;
+
+        @include max-width($xl-max) {
+            width: calc(100% - 32px);
+        }
+    }
+
+    .btn--go-to {
+        margin: 24px auto 0;
+        padding: 14px 24px;
+        width: fit-content;
+    }
+}
+
+body:not(.template--non-authenticated) {
+    main {
+        background-color: $color-white;
+    }
+}

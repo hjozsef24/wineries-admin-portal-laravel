@@ -1,0 +1,40 @@
+.season-picker__wrapper {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+
+    @include max-width($xl-max) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    > p {
+        width: calc(25% - 12px);
+
+        @include max-width($xl-max) {
+            width: 100%;
+        }
+    }
+
+    .season-picker__inputs {
+        width: calc(75% - 12px);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        @include max-width($xl-max) {
+            align-items: flex-start;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .input__group {
+            width: calc(25% - 16px);
+
+            @include max-width($xl-max) {
+                width: calc(50% - 6px);
+            }
+        }
+    }
+}

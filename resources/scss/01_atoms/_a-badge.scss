@@ -1,0 +1,21 @@
+.badge {
+  background-color: $color-brand-blue;
+  padding: 8px 16px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  border-radius: 360px;
+  cursor: default;
+
+  &.badge--light {
+    font-weight: 500;
+    color: $color-neutral-700;
+    background-color: $color-brand-light-green;
+  }
+
+  &.badge--white {
+    font-weight: 500;
+    color: $color-neutral-700;
+    background-color: $color-white;
+  }
+}

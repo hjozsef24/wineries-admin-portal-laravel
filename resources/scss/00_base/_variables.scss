@@ -1,0 +1,53 @@
+// Paths
+$imagePath: "../assets/images/"; // background: url(#{$imagePath}/wrapper.png)
+
+// Screen Sizes
+$sm-min: 576px;
+$md-min: 768px;
+$lg-min: 992px;
+$xl-min: 1200px;
+$xxl-min: 1400px;
+$sm-max: 575px;
+$md-max: 767px;
+$lg-max: 991px;
+$xl-max: 1199px;
+$xxl-max: 1399px;
+
+//Fonts
+$font-outfit: "Outfit", serif;
+
+// Colors
+$color-white: #ffffff;
+$color-black: #000000;
+$color-overlay: rgba(16, 18, 35, 0.6);
+
+// Colors: Neutrals
+$color-neutral-100: #f3f4f8;
+$color-neutral-200: #d2d4da;
+$color-neutral-300: #b3b5bd;
+$color-neutral-400: #9496a1;
+$color-neutral-500: #777986;
+$color-neutral-600: #5b5d6b;
+$color-neutral-700: #404252;
+$color-neutral-800: #282a3a;
+$color-neutral-900: #101223;
+
+// Colors: Grey
+$color-brand-red: #e03c45;
+$color-brand-red-light: #f9e5e7;
+$color-brand-red-secondary: #e9767d;
+$color-brand-green: #4c6c4e;
+$color-brand-light-green: #e7ebe8;
+$color-brand-blue: #314a5d;
+
+// Gradients
+$gradient-dark: linear-gradient(
+  180deg,
+  rgba(16, 18, 35, 0.5) 0%,
+  rgba(16, 18, 35, 0) 100%
+);
+
+// Shadows
+$shadow-card: 0px 1px 4px 0px rgba(0, 0, 0, 0.2);
+$shadow-base: 0px 8px 32px 0px rgba(0, 0, 0, 0.12);
+$shadow-text: 0px 4px 60px rgba(0, 0, 0, 0.8);

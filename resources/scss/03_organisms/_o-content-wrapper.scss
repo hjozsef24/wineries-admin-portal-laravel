@@ -1,0 +1,22 @@
+main {
+    > .content__wrapper {
+        width: calc(75% - 180px);
+        padding-top: 32px;
+        padding-bottom: 48px;
+        max-width: 960px;
+
+        @include max-width($xl-max) {
+            width: 100%;
+            padding-left: 24px;
+            padding-right: 24px;
+            padding-bottom: 32px;
+        }
+
+        .content__wrapper__title {
+            padding-bottom: 12px;
+            margin-bottom: 32px;
+            color: $color-neutral-700;
+            border-bottom: 1px solid $color-neutral-200;
+        }
+    }
+}

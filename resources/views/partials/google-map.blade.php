@@ -1,0 +1,1 @@
+<div id="map" class="js-google-map google-map" data-initial-coordinates="{{ $coordinates ?? '' }}" data-initial-address="{{ $address ?? '' }}" height="480"></div>

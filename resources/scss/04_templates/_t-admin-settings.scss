@@ -1,0 +1,42 @@
+.template--admin-settings {
+    .content__wrapper {
+        form {
+            width: 45%;
+
+            @include max-width($xl-max) {
+                width: 100%;
+            }
+        }
+
+        .table__wrapper {
+            width: 60%;
+        }
+    }
+
+    h6 {
+        color: $color-neutral-700;
+
+        & + .form__register {
+            margin-top: 32px;
+        }
+    }
+
+    .table__wrapper {
+        table {
+            td {
+                &.actions {
+                    display: table-cell;
+
+                    .action-icon {
+                        width: fit-content;
+                    }
+                }
+            }
+        }
+    }
+
+    hr {
+        border-top: 1px solid $color-neutral-100;
+        margin: 48px 0;
+    }
+}

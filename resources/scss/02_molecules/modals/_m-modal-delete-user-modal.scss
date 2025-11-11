@@ -1,0 +1,62 @@
+.modal__delete-user {
+    .modal__general__content.modal__general__content {
+        @include max-width($xl-max) {
+            max-height: 100%;
+        }
+
+        img {
+            width: 112px;
+            height: 112px;
+            margin: 0 auto 24px auto;
+            display: block;
+
+            @include max-width($xl-max) {
+                width: 64px;
+                height: 64px;
+            }
+        }
+
+        h4 {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .primary-message {
+            font-size: 20px;
+            line-height: 24px;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 16px;
+
+            span {
+                font-weight: 500;
+            }
+        }
+
+        .secondary-message {
+            text-align: center;
+            font-size: 18px;
+            line-height: 24px;
+        }
+
+        .buttons__wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 32px;
+            gap: 12px;
+
+            @include max-width($xl-max) {
+                flex-direction: column-reverse;
+            }
+
+            .btn {
+                width: 232px;
+                white-space: pre;
+
+                @include max-width($xl-max) {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

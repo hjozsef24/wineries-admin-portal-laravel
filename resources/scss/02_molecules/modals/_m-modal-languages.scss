@@ -1,0 +1,33 @@
+.modal__languages-list {
+    width: 640px;
+    height: 420px;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    @include max-width($xl-max) {
+        width: calc(100% - 24px);
+    }
+
+    .modal__general__content {
+        columns: 2;
+        margin-left: 12px;
+
+        @include max-width($xl-max) {
+            columns: unset;
+            margin-left: 0;
+        }
+
+        .input__group:not(.input__group--checkbox) {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .input__group--checkbox {
+            label {
+                @include max-width($xl-max) {
+                    width: calc(100% - 24px);
+                }
+            }
+        }
+    }
+}

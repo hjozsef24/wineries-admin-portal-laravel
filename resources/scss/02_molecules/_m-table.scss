@@ -1,0 +1,87 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+
+    @include max-width($xl-max) {
+        table-layout: auto !important;
+    }
+
+    thead {
+        font-weight: 600;
+        border-bottom: 1px solid;
+
+        a {
+            text-align: left;
+            color: $color-neutral-900;
+        }
+    }
+
+    tfoot {
+        border-top: 1px solid;
+        font-weight: 600;
+    }
+
+    th,
+    td {
+        border: 1px solid $color-neutral-300;
+        padding: 14px;
+        text-align: left;
+        font-family: $font-outfit;
+        vertical-align: middle;
+
+        strong {
+            font-weight: 600;
+        }
+    }
+
+    td {
+        @include max-width($xl-max) {
+            white-space: nowrap;
+        }
+
+        &.actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .action-icon {
+                padding: 8px 12px;
+                border-radius: 4px;
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                color: $color-white;
+
+                &.action-icon--edit {
+                    background-color: $color-brand-green;
+                }
+
+                &.action-icon--delete {
+                    background-color: $color-brand-blue;
+                }
+
+                img {
+                    width: 16px;
+                    height: 16px;
+                }
+            }
+        }
+    }
+
+    tbody {
+        tr {
+            &:hover {
+                background-color: $color-neutral-100;
+            }
+        }
+    }
+}
+
+.table__wrapper {
+    overflow-x: auto;
+
+    h6 {
+        margin-bottom: 32px;
+    }
+}

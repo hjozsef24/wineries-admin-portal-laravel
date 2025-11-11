@@ -1,0 +1,23 @@
+.loader__wrapper {
+  margin: 40px auto 0;
+
+  @include max-width($xl-max){
+    margin: 24px auto 0;
+  }
+
+  .loader {
+    width: 48px;
+    height: 48px;
+    display: block;
+    animation: rotate 1s linear infinite;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

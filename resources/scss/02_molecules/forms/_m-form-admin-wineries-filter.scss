@@ -1,0 +1,15 @@
+.form__admin-wineries-filter {
+    margin-bottom: 32px;
+
+    .buttons__wrapper {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-top: -12px;
+
+        button {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+        }
+    }
+}

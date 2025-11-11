@@ -1,0 +1,52 @@
+.timetable__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-left: 12px;
+
+    .timetable__row {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+
+        @include max-width($xl-max) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .timetable__column {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+
+            @include max-width($xl-max) {
+                align-items: center;
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+
+            &:first-of-type {
+                width: calc(25% - 12px);
+
+                @include max-width($xl-max) {
+                    width: 100%;
+                }
+            }
+
+            &:last-of-type {
+                width: calc(75% - 12px);
+
+                @include max-width($xl-max) {
+                    width: 100%;
+                }
+
+                .input__group--checkbox {
+                    @include max-width($xl-max) {
+                        flex-basis: 100%;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,43 @@
+.tabs__wrapper {
+    margin: 32px 0;
+
+    .tabs__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        border-bottom: 1px solid $color-neutral-100;
+        overflow-x: auto;
+
+        .tabs__header__item {
+            padding: 8px 16px;
+            cursor: pointer;
+            background-color: $color-neutral-100;
+            color: $color-neutral-800;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 4px;
+            font-weight: 400;
+
+            &.active {
+                background-color: $color-neutral-800;
+                color: $color-white;
+                font-weight: 500;
+            }
+        }
+    }
+
+    .tabs__body {
+        border: 1px solid $color-neutral-200;
+        border-top: 0;
+        padding: 24px;
+        border-radius: 0 0px 4px 4px;
+
+        .tabs__body__item {
+            display: none;
+
+            &.active {
+                display: block;
+            }
+        }
+    }
+}

@@ -1,0 +1,56 @@
+.modal__general {
+    position: fixed;
+    top: 80px;
+    width: 888px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: $color-white;
+    z-index: 2;
+    height: calc(100% - 160px);
+    padding: 72px 96px 0 40px;
+    border-radius: 48px;
+    display: none;
+
+    @include max-width($xl-max) {
+        width: calc(100% - 24px);
+        padding: 64px 24px 0 24px;
+        border-radius: 32px;
+    }
+
+    &.is-active {
+        display: block;
+    }
+
+    .modal__general__content {
+        overflow-y: auto;
+        max-height: calc(100% - 80px);
+        padding-bottom: 40px;
+
+        @include max-width($xl-max) {
+            padding-bottom: 32px;
+        }
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .modal__close {
+        position: fixed;
+        right: 16px;
+        top: 16px;
+        cursor: pointer;
+        z-index: 9;
+
+        @include max-width($xl-max) {
+            width: 40px;
+            height: 40px;
+        }
+    }
+
+    .modal__title{
+        color: $color-neutral-700;
+        margin-left: 8px;
+        margin-bottom: 24px;
+    }
+}

@@ -1,0 +1,12 @@
+.text-wrapper,
+.text__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  a:not(.btn) {
+    font-weight: 600;
+    color: $color-brand-green;
+    text-decoration: underline;
+  }
+}

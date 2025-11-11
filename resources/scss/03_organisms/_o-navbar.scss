@@ -1,0 +1,42 @@
+.navbar__wrapper {
+    padding: 32px 16px;
+    width: calc(25% - 24px);
+    background-color: $color-neutral-100;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include max-width($xl-max) {
+        display: none;
+    }
+
+    a:not(.header__logo):not(.btn) {
+        padding: 12px 16px;
+        font-weight: 500;
+        border-radius: 16px;
+        color: $color-neutral-700;
+        width: 100%;
+
+        &.is-active {
+            background: $color-white;
+        }
+
+        &:not(.is-active):hover {
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    .header__logo {
+        padding: 0 12px;
+    }
+
+    button {
+        margin-top: 16px;
+        margin-left: 16px;
+        cursor: pointer;
+
+        @include max-width($xl-max) {
+            margin-top: 0;
+        }
+    }
+}

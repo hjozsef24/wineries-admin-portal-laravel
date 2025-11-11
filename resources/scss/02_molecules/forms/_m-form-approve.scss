@@ -1,0 +1,9 @@
+.form__approve{
+    .input__group{
+        input{
+            &:disabled, &.disabled{
+                color: $color-neutral-700;
+            }
+        }
+    }
+}

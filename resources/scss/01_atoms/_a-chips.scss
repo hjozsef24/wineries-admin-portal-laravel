@@ -1,0 +1,31 @@
+.chips__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+
+    .chip {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 16px;
+        border-radius: 360px;
+        background-color: $color-neutral-800;
+
+        p {
+            font-size: 14px;
+            line-height: 20px;
+            font-weight: 500;
+            color: $color-white;
+        }
+
+        .btn {
+            color: $color-white;
+            font-size: 18px;
+            line-height: 1;
+            padding: 0;
+            background-color: transparent;
+            border: 0;
+        }
+    }
+}

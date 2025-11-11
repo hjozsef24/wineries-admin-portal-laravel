@@ -1,0 +1,22 @@
+form.form__services {
+    gap: 24px;
+
+    @include max-width($xl-max) {
+        gap: 16px;
+    }
+
+    .services__meal-checkboxes__wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 24px;
+
+        .input__group--checkbox.input__group--checkbox {
+            label {
+                @include max-width($xl-max) {
+                    line-height: 1;
+                }
+            }
+        }
+    }
+}
